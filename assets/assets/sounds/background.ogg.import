@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/background.ogg-d1a997505733e5ec08dac35363dd1b0b.oggstr"
+
+[deps]
+
+source_file="res://assets/assets/sounds/background.ogg"
+dest_files=[ "res://.import/background.ogg-d1a997505733e5ec08dac35363dd1b0b.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0
